@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 /* ============================================================
    EduTrauma Tools — Auditoría de coherencia
-   Uso:  node design/auditar.mjs      (desde ~/Desktop/EduTrauma_Tools)
+   Uso:  node design/auditar.mjs      (desde ~/Code/EduTrauma/edutrauma-tools)
 
    Detecta mecánicamente que la app no se rompa ni se desalinee. Sin
    opiniones: o cumple la regla o no. Correr ANTES de cada deploy.

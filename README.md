@@ -56,11 +56,11 @@ en `design/DESIGN.md` → "Reglas de la casa".
 
 ## Deploy
 
-Fuente de verdad local: `~/Desktop/EduTrauma_Tools/`. Para publicar:
+Fuente de verdad local: `~/Code/EduTrauma/edutrauma-tools/`. Para publicar:
 ```bash
 # clonar fresco, copiar SIN pisar .git/CNAME, commit, push
 git clone https://github.com/eliasadolfo/edutrauma-tools.git _pub && cd _pub
-rsync -a --exclude '.git' --exclude 'CNAME' ~/Desktop/EduTrauma_Tools/ .
+rsync -a --exclude '.git' --exclude 'CNAME' ~/Code/EduTrauma/edutrauma-tools/ .
 git add -A && git commit -m "..." && git push   # Pages publica en ~1 min
 ```
 ⚠️ NO usar rsync directo sobre un clon que tenga `.git` sin `--exclude '.git'` (lo borra).

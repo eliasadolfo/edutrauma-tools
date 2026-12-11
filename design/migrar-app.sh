@@ -14,7 +14,7 @@
 # Uso: bash design/migrar-app.sh [destino]
 # ============================================================
 set -e
-DEST="${1:-$HOME/Desktop/EduTrauma_Tools}"
+DEST="${1:-$HOME/Code/EduTrauma/edutrauma-tools}"
 cd "$DEST"
 
 echo "→ 1. El hub actual queda como respaldo en /clasico.html"
